@@ -1,0 +1,7 @@
+{
+  "name": "M/S Shanti Enterprises",
+  "description": "A futuristic, glassmorphic cosmetics distribution platform featuring product showcases, order management, and dynamic payment gateways.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
